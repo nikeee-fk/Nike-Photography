@@ -1,0 +1,43 @@
+.region-navigation {
+  display: flex;
+  flex: 1;
+  flex-wrap: wrap;
+  gap: 30px clamp(36px, 8vw, 110px);
+}
+
+.region-group {
+  min-width: 180px;
+}
+
+.region-country {
+  margin: 0 0 10px;
+  color: #111;
+  font-size: 10px;
+  font-weight: 500;
+  letter-spacing: 0.16em;
+}
+
+.region-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px 16px;
+  margin: 0;
+  padding: 0;
+  color: #777;
+  font-size: 9px;
+  letter-spacing: 0.12em;
+  list-style: none;
+  text-transform: uppercase;
+}
+
+@media (max-width: 700px) {
+  .region-navigation {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px 24px;
+  }
+
+  .region-group {
+    min-width: 0;
+  }
+}
