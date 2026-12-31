@@ -417,7 +417,7 @@ if (!globeShell) {
       const { clientWidth, clientHeight } = shell;
       if (!clientWidth || !clientHeight) return;
       camera.aspect = clientWidth / clientHeight;
-      const targetDiameter = Math.min(clientWidth, clientHeight) * 0.78;
+      const targetDiameter = Math.min(clientWidth, clientHeight) * 0.9;
       camera.position.z = (clientHeight * 1.58)
         / (targetDiameter * Math.tan(THREE.MathUtils.degToRad(camera.fov / 2)));
       camera.updateProjectionMatrix();
