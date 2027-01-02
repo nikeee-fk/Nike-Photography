@@ -40,7 +40,7 @@ body:has(.works-view:not([hidden])){overflow:hidden}
   .works-view .works-note{margin-top:16px}
 }
 
-.photo-modal.open{display:block;overflow:auto;padding:24px}
-.photo-modal.open .modal-inner{width:max-content;max-width:none;margin:0 auto}
-.photo-modal.open .modal-inner img{width:auto;height:auto;max-width:none;max-height:none;object-fit:initial}
+.photo-modal.open{display:flex;align-items:center;justify-content:center;overflow:auto;padding:24px}
+.photo-modal.open .modal-inner{width:max-content;max-width:calc(100vw - 48px);margin:auto}
+.photo-modal.open .modal-inner img{width:auto;height:auto;max-width:100%;max-height:calc(100vh - 180px);object-fit:contain}
 .photo-modal.open .modal-close{position:fixed;top:12px;right:16px;z-index:101;padding:4px 10px;background:rgba(23,23,23,.9)}
