@@ -28,34 +28,30 @@
       <div class="home-footer"><span>Selected photographs</span><span>2023—2026</span></div>
     </section>
     <section class="view inner-view works-view" data-view="works" hidden>
-      <div class="view-header">
-        <div><p class="eyebrow">02 / Gallery</p><h2>Selected works</h2></div>
-        <button class="back-button" type="button" data-route="home">← Home</button>
-      </div>
       <div class="works-wrap">
+        <div class="works-toolbar">
+          <nav class="region-navigation" aria-label="Browse works by country and region">
+            <section class="region-group" aria-labelledby="region-china">
+              <h3 class="region-country" id="region-china">CHINA</h3>
+              <ul class="region-list">
+                <li>BEJING</li>
+                <li>SHANDONG</li>
+                <li>FUJIAN</li>
+              </ul>
+            </section>
+            <section class="region-group" aria-labelledby="region-japan">
+              <h3 class="region-country" id="region-japan">JAPAN</h3>
+              <ul class="region-list">
+                <li>WAKAYAMA</li>
+                <li>KYOUTO</li>
+                <li>OSAKA</li>
+                <li>NARA</li>
+              </ul>
+            </section>
+          </nav>
+          <button class="pause-button" id="pauseButton" type="button">Pause motion</button>
+        </div>
         <div class="works-content">
-          <div class="works-toolbar">
-            <nav class="region-navigation" aria-label="Browse works by country and region">
-              <section class="region-group" aria-labelledby="region-china">
-                <h3 class="region-country" id="region-china">CHINA</h3>
-                <ul class="region-list">
-                  <li>BEJING</li>
-                  <li>SHANDONG</li>
-                  <li>FUJIAN</li>
-                </ul>
-              </section>
-              <section class="region-group" aria-labelledby="region-japan">
-                <h3 class="region-country" id="region-japan">JAPAN</h3>
-                <ul class="region-list">
-                  <li>WAKAYAMA</li>
-                  <li>KYOUTO</li>
-                  <li>OSAKA</li>
-                  <li>NARA</li>
-                </ul>
-              </section>
-            </nav>
-            <button class="pause-button" id="pauseButton" type="button">Pause motion</button>
-          </div>
           <div class="works-rows" id="worksRows" aria-label="Selected works"></div>
           <p class="works-note">Click any photograph to enlarge it.</p>
         </div>
