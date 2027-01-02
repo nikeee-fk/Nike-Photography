@@ -39,3 +39,8 @@ body:has(.works-view:not([hidden])){overflow:hidden}
   .works-view .work-card img{height:105px}
   .works-view .works-note{margin-top:16px}
 }
+
+.photo-modal.open{display:block;overflow:auto;padding:24px}
+.photo-modal.open .modal-inner{width:max-content;max-width:none;margin:0 auto}
+.photo-modal.open .modal-inner img{width:auto;height:auto;max-width:none;max-height:none;object-fit:initial}
+.photo-modal.open .modal-close{position:fixed;top:12px;right:16px;z-index:101;padding:4px 10px;background:rgba(23,23,23,.9)}
