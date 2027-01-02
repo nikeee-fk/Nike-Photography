@@ -18,6 +18,7 @@
 @keyframes earth-glow{0%,100%{transform:scale(.96);opacity:.65}50%{transform:scale(1.04);opacity:1}}
 .modal-inner img{opacity:0;transform:scale(1.035);transition:opacity .7s ease,transform .9s cubic-bezier(.2,.8,.2,1)}
 .modal-inner img.loaded{opacity:1;transform:none}
+.modal-inner .modal-status{margin:0 0 12px;color:#ccc;font:20px "Bradley Hand ITC",cursive;letter-spacing:.04em}
 @media(max-width:700px){.earth{right:-8vw;top:31%;width:clamp(215px,64vw,315px);opacity:.78}.home-view h1{font-size:clamp(65px,18vw,100px)}.home-inner{max-width:82vw}}
 @media(prefers-reduced-motion:reduce){.earth-surface,.earth-surface:before,.earth-clouds,.earth-glow{animation:none}}
 
