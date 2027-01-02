@@ -63,3 +63,10 @@ body:not(.home-route) .site-header{background:#fff;color:#000}
 body:not(.home-route) .site-header .main-nav{color:#000}
 body:not(.home-route) .site-header .main-nav a:hover,
 body:not(.home-route) .site-header .main-nav a.active{color:#000}
+body:not(.home-route){background:#fff;color:#000}
+body:not(.home-route) .site-header,
+body:not(.home-route) .site-footer,
+body:not(.home-route) .view:not([hidden]){background:#fff;color:#000}
+body:not(.home-route) .site-header *,
+body:not(.home-route) .site-footer *,
+body:not(.home-route) .view:not([hidden]) *{color:#000;font-weight:700}
